@@ -1,4 +1,3 @@
 streamlit
-pandas
-numpy
 scikit-learn
+catagory_encoders
